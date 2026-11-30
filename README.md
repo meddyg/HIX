@@ -63,4 +63,4 @@ dist/                what you publish       .work/   everything generated
 ## Authors
 
 - [Juan Esteban Sánchez](https://juanes.meddyg.com)
-- Alejandro Benavides
+- [Alejandro Benavides](https://www.linkedin.com/in/abenavidescr/)
