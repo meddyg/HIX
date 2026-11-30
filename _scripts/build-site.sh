@@ -27,7 +27,11 @@ mkdir -p fsh-generated
 # -tx n/a: no terminology server. The IG has no ValueSets, CodeSystems or
 # bindings, and tx.fhir.org timeouts were failing builds. Remove it once the IG
 # binds codes that need validating.
-java -Xmx4g -jar .work/tools/publisher.jar publisher -ig . -tx n/a
+# -trust-template: newer publishers refuse templates that run ant
+# scripts unless they are trusted by name. template-local extends HL7's
+# fhir.base.template, which does; trust that one only, never "all".
+java -Xmx4g -jar .work/tools/publisher.jar publisher -ig . -tx n/a \
+  -trust-template fhir.base.template
 
 # The publisher honours path-output and path-tx-cache, but two things have no
 # parameter: it drops its terminology QA report into ./output and its schema

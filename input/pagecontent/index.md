@@ -87,3 +87,7 @@ La guía se publica también en formatos pensados para leerla fuera del sitio.
 HIX es una guía sobre FHIR R5 que se basa en perfiles IHE publicados sobre R4. De los que compone, solo MHD tiene una edición sobre R5, la [5.0.0](https://profiles.ihe.net/ITI/MHD/history.html), una Trial Implementation que IHE mantiene en paralelo a la línea 4.2.x sobre R4 y que HIX fija. Los demás están solo sobre R4. HIX sigue sus modelos, transacciones y vocabulario sobre R5 sin declarar conformidad con sus artefactos R4, como explica la [sección 2.1](volume-1-concepts.html#relacion-con-mhds). IUA, ATNA y CT no se distribuyen como paquetes FHIR, y por eso no figuran aquí aunque HIX los use. MHDS tampoco figura, porque HIX lo toma como referencia y no depende de su paquete.
 
 {% include dependency-table.xhtml %}
+
+### Autores
+
+HIX es obra de [Juan Esteban Sánchez](https://juanes.meddyg.com) y [Alejandro Benavides](https://www.linkedin.com/in/abenavidescr/), y la publica Meddyg.
